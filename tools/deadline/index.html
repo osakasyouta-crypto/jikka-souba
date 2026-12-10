@@ -1,13 +1,13 @@
-<!DOCTYPE html><html lang="ja"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>空き家の3000万円特別控除 期限チェック</title></head> <body> <header> <p><a href="/jikka-souba/">実家の相場チェック（仮称）</a></p> <nav> <a href="/jikka-souba/guide/souzoku-jikka-shirabekata/">相続した実家の調べ方</a> <a href="/jikka-souba/tools/deadline/">3000万円特別控除の期限チェック</a> </nav> </header> <main>  <h1>空き家の譲渡所得3,000万円特別控除の期限チェック</h1> <p>
+<!DOCTYPE html><html lang="ja"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#1e4d3b"><title>空き家の3000万円特別控除 期限チェック</title><link rel="stylesheet" href="/jikka-souba/style.css"></head> <body> <header class="site-header"> <div class="container header-inner"> <p class="site-logo"><a href="/jikka-souba/">実家の相場チェック（仮称）</a></p> <nav class="site-nav"> <a href="/jikka-souba/guide/souzoku-jikka-shirabekata/">相続した実家の調べ方</a> <a href="/jikka-souba/tools/deadline/">3000万円特別控除の期限チェック</a> </nav> </div> </header> <main class="container"> <nav class="breadcrumb" aria-label="パンくずリスト"> <ol> <li> <a href="/jikka-souba/">トップ</a> </li><li> <span aria-current="page">空き家の3000万円特別控除 期限チェック</span> </li> </ol> </nav>  <h1>空き家の譲渡所得3,000万円特別控除の期限チェック</h1> <p>
 被相続人の居住用財産（空き家）の特例では、「相続の開始があった日から3年を経過する日の属する年の
     12月31日までに売ること」が要件の1つです。また特例自体の適用期限は令和9年（2027年）12月31日までの譲渡です。
     相続開始日を入力すると、期限の目安を表示します。要件の当てはめは行いません。適用可否は税務署・税理士にご確認ください。
-</p> <label>相続開始日（被相続人が亡くなった日）:
-<input type="date" id="start"> </label> <button id="calc" type="button">期限を表示</button> <div id="result" aria-live="polite"></div> <script type="module">const a=new Date(2027,11,31);document.getElementById("calc").addEventListener("click",()=>{const c=document.getElementById("start").value,l=document.getElementById("result");if(!c){l.textContent="相続開始日を入力してください。";return}const o=new Date(c+"T00:00:00"),e=new Date(o);e.setFullYear(e.getFullYear()+3);const t=new Date(e.getFullYear(),11,31),s=t<a?t:a,r=Math.ceil((s-new Date)/864e5),u=n=>`${n.getFullYear()}年${n.getMonth()+1}月${n.getDate()}日`;l.innerHTML=`<p>売却期限の目安: <strong>${u(s)}</strong>`+(t>a?"（特例自体の適用期限 2027年12月31日が先に来ます）":"")+`</p><p>今日から約${r}日です。</p><p>これは期限の計算のみです。その他の要件（昭和56年5月31日以前の建築、売却代金1億円以下等）の確認は公式情報をご覧ください。</p>`});</script>  </main> <footer> <hr> <p>
+</p> <div class="tool-card"> <label>相続開始日（被相続人が亡くなった日）:
+<input type="date" id="start"> </label> <button id="calc" type="button">期限を表示</button> <div id="result" class="tool-result" aria-live="polite"></div> </div> <script type="module">const a=new Date(2027,11,31);document.getElementById("calc").addEventListener("click",()=>{const c=document.getElementById("start").value,l=document.getElementById("result");if(!c){l.textContent="相続開始日を入力してください。";return}const o=new Date(c+"T00:00:00"),e=new Date(o);e.setFullYear(e.getFullYear()+3);const t=new Date(e.getFullYear(),11,31),s=t<a?t:a,r=Math.ceil((s-new Date)/864e5),u=n=>`${n.getFullYear()}年${n.getMonth()+1}月${n.getDate()}日`;l.innerHTML=`<p>売却期限の目安: <strong>${u(s)}</strong>`+(t>a?"（特例自体の適用期限 2027年12月31日が先に来ます）":"")+`</p><p>今日から約${r}日です。</p><p>これは期限の計算のみです。その他の要件（昭和56年5月31日以前の建築、売却代金1億円以下等）の確認は公式情報をご覧ください。</p>`});</script>  </main> <footer class="site-footer"> <div class="container"> <p>
 出典：国土交通省 不動産情報ライブラリの不動産取引価格情報をもとに集計・作成しています。
-        本ページの数値は過去の取引事例に基づく参考情報であり、特定の物件の価格や売却可能性を保証するものではありません。
+          本ページの数値は過去の取引事例に基づく参考情報であり、特定の物件の価格や売却可能性を保証するものではありません。
 </p> <p>
 このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません
 </p> <p>
 個別の売却判断・税務判断については、宅地建物取引士・税理士等の専門家にご相談ください。
-</p> </footer> </body></html>
+</p> </div> </footer> </body></html>
