@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osakasyouta-crypto.github.io/jikka-souba/sitemap.xml
